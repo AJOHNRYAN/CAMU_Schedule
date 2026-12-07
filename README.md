@@ -149,7 +149,8 @@ slot.html
 
 ## OUTPUT:
 
-![alt text](slot.png)
+![alt text](Shedule/slot/static/slot.png)
+
 
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
